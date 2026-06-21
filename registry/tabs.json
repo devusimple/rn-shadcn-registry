@@ -1,0 +1,11 @@
+{
+  "name": "tabs",
+  "description": "Tabs component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/tabs.tsx",
+      "target": "src/components/ui/tabs.tsx"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "button",
+  "description": "Reusable button component with multiple variants",
+  "dependencies": [
+    "tailwind-variants"
+  ],
+  "files": [
+    {
+      "source": "/components/button.tsx",
+      "target": "src/components/ui/button.tsx"
+    }
+  ]
+}

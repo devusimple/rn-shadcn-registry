@@ -1,0 +1,11 @@
+{
+  "name": "calendar",
+  "description": "Calendar date picker component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/calendar.tsx",
+      "target": "src/components/ui/calendar.tsx"
+    }
+  ]
+}

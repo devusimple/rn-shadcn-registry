@@ -1,0 +1,11 @@
+{
+  "name": "accordion",
+  "description": "Collapsible accordion component for showing/hiding content",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/accordion.tsx",
+      "target": "src/components/ui/accordion.tsx"
+    }
+  ]
+}

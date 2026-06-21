@@ -1,0 +1,11 @@
+{
+  "name": "separator",
+  "description": "Separator component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/separator.tsx",
+      "target": "src/components/ui/separator.tsx"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "carousel",
+  "description": "Carousel component for cycling through items",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/carousel.tsx",
+      "target": "src/components/ui/carousel.tsx"
+    }
+  ]
+}

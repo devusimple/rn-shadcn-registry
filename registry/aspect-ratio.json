@@ -1,0 +1,11 @@
+{
+  "name": "aspect-ratio",
+  "description": "Component for maintaining aspect ratio",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/aspect-ratio.tsx",
+      "target": "src/components/ui/aspect-ratio.tsx"
+    }
+  ]
+}

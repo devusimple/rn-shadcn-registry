@@ -1,0 +1,11 @@
+{
+  "name": "drawer",
+  "description": "Drawer component for side panels",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/drawer.tsx",
+      "target": "src/components/ui/drawer.tsx"
+    }
+  ]
+}

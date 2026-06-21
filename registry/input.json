@@ -1,0 +1,11 @@
+{
+  "name": "input",
+  "description": "Text input component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/input.tsx",
+      "target": "src/components/ui/input.tsx"
+    }
+  ]
+}

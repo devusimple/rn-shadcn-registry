@@ -1,0 +1,11 @@
+{
+  "name": "alert-dialog",
+  "description": "Modal dialog for alerts and confirmations",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/alert-dialog.tsx",
+      "target": "src/components/ui/alert-dialog.tsx"
+    }
+  ]
+}

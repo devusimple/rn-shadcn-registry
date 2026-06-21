@@ -1,0 +1,15 @@
+{
+  "name": "toggle-group",
+  "description": "Toggle group component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/toggle-group.tsx",
+      "target": "src/components/ui/toggle-group.tsx"
+    },
+    {
+      "source": "/components/toggle.tsx",
+      "target": "src/components/ui/toggle.tsx"
+    }
+  ]
+}

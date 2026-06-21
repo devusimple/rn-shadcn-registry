@@ -1,0 +1,15 @@
+{
+  "name": "date-picker",
+  "description": "Date picker component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/date-picker.tsx",
+      "target": "src/components/ui/date-picker.tsx"
+    },
+    {
+      "source": "/components/calendar.tsx",
+      "target": "src/components/ui/calendar.tsx"
+    }
+  ]
+}

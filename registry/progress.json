@@ -1,0 +1,13 @@
+{
+  "name": "progress",
+  "description": "Progress bar component",
+  "dependencies": [
+    "react-native-reanimated"
+  ],
+  "files": [
+    {
+      "source": "/components/progress.tsx",
+      "target": "src/components/ui/progress.tsx"
+    }
+  ]
+}

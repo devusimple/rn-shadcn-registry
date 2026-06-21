@@ -1,0 +1,13 @@
+{
+  "name": "text",
+  "description": "Text component with typography variants",
+  "dependencies": [
+    "tailwind-variants"
+  ],
+  "files": [
+    {
+      "source": "/components/text.tsx",
+      "target": "src/components/ui/text.tsx"
+    }
+  ]
+}

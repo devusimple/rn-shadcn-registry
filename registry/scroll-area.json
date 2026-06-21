@@ -1,0 +1,11 @@
+{
+  "name": "scroll-area",
+  "description": "Scroll area component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/scroll-area.tsx",
+      "target": "src/components/ui/scroll-area.tsx"
+    }
+  ]
+}

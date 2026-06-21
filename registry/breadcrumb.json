@@ -1,0 +1,11 @@
+{
+  "name": "breadcrumb",
+  "description": "Breadcrumb navigation component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/breadcrumb.tsx",
+      "target": "src/components/ui/breadcrumb.tsx"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "radio-group",
+  "description": "Radio group component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/radio-group.tsx",
+      "target": "src/components/ui/radio-group.tsx"
+    }
+  ]
+}

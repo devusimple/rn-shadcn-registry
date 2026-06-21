@@ -1,0 +1,11 @@
+{
+  "name": "collapsible",
+  "description": "Collapsible panel component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/collapsible.tsx",
+      "target": "src/components/ui/collapsible.tsx"
+    }
+  ]
+}

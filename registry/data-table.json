@@ -1,0 +1,11 @@
+{
+  "name": "data-table",
+  "description": "Data table component for displaying tabular data",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/data-table.tsx",
+      "target": "src/components/ui/data-table.tsx"
+    }
+  ]
+}

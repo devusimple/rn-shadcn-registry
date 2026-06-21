@@ -1,0 +1,14 @@
+{
+  "name": "cn",
+  "description": "Utility function for merging Tailwind CSS classes with conflict resolution",
+  "dependencies": [
+    "clsx",
+    "tailwind-merge"
+  ],
+  "files": [
+    {
+      "source": "/components/cn.ts",
+      "target": "src/lib/cn.ts"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "toast",
+  "description": "Toast notification component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/toast.tsx",
+      "target": "src/components/ui/toast.tsx"
+    }
+  ]
+}

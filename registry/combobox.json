@@ -1,0 +1,11 @@
+{
+  "name": "combobox",
+  "description": "Combobox input with autocomplete",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/combobox.tsx",
+      "target": "src/components/ui/combobox.tsx"
+    }
+  ]
+}

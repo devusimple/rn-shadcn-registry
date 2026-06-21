@@ -1,0 +1,11 @@
+{
+  "name": "card",
+  "description": "Card component for displaying content in a contained area",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/card.tsx",
+      "target": "src/components/ui/card.tsx"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "command",
+  "description": "Command palette component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/command.tsx",
+      "target": "src/components/ui/command.tsx"
+    }
+  ]
+}

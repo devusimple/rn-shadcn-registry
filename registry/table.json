@@ -1,0 +1,11 @@
+{
+  "name": "table",
+  "description": "Table component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/table.tsx",
+      "target": "src/components/ui/table.tsx"
+    }
+  ]
+}

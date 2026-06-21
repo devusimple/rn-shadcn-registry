@@ -1,0 +1,11 @@
+{
+  "name": "context-menu",
+  "description": "Context menu component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/context-menu.tsx",
+      "target": "src/components/ui/context-menu.tsx"
+    }
+  ]
+}

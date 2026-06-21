@@ -1,0 +1,11 @@
+{
+  "name": "input-otp",
+  "description": "One-time password input component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/input-otp.tsx",
+      "target": "src/components/ui/input-otp.tsx"
+    }
+  ]
+}

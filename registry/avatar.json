@@ -1,0 +1,11 @@
+{
+  "name": "avatar",
+  "description": "Avatar component for user profile images",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/avatar.tsx",
+      "target": "src/components/ui/avatar.tsx"
+    }
+  ]
+}

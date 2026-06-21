@@ -1,0 +1,11 @@
+{
+  "name": "select",
+  "description": "Select dropdown component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/select.tsx",
+      "target": "src/components/ui/select.tsx"
+    }
+  ]
+}

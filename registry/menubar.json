@@ -1,0 +1,11 @@
+{
+  "name": "menubar",
+  "description": "Menu bar component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/menubar.tsx",
+      "target": "src/components/ui/menubar.tsx"
+    }
+  ]
+}

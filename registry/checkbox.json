@@ -1,0 +1,11 @@
+{
+  "name": "checkbox",
+  "description": "Checkbox input component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/checkbox.tsx",
+      "target": "src/components/ui/checkbox.tsx"
+    }
+  ]
+}

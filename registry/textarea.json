@@ -1,0 +1,11 @@
+{
+  "name": "textarea",
+  "description": "Textarea input component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/textarea.tsx",
+      "target": "src/components/ui/textarea.tsx"
+    }
+  ]
+}

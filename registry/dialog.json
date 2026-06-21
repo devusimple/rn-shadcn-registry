@@ -1,0 +1,11 @@
+{
+  "name": "dialog",
+  "description": "Modal dialog component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/dialog.tsx",
+      "target": "src/components/ui/dialog.tsx"
+    }
+  ]
+}

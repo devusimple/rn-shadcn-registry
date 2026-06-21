@@ -1,0 +1,11 @@
+{
+  "name": "navigation-menu",
+  "description": "Navigation menu component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/navigation-menu.tsx",
+      "target": "src/components/ui/navigation-menu.tsx"
+    }
+  ]
+}

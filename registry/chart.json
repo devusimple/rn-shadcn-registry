@@ -1,0 +1,13 @@
+{
+  "name": "chart",
+  "description": "Chart component for data visualization",
+  "dependencies": [
+    "react-native-svg"
+  ],
+  "files": [
+    {
+      "source": "/components/chart.tsx",
+      "target": "src/components/ui/chart.tsx"
+    }
+  ]
+}

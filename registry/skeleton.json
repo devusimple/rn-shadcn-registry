@@ -1,0 +1,11 @@
+{
+  "name": "skeleton",
+  "description": "Skeleton loading component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/skeleton.tsx",
+      "target": "src/components/ui/skeleton.tsx"
+    }
+  ]
+}

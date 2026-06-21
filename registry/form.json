@@ -1,0 +1,11 @@
+{
+  "name": "form",
+  "description": "Form component with validation",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/form.tsx",
+      "target": "src/components/ui/form.tsx"
+    }
+  ]
+}

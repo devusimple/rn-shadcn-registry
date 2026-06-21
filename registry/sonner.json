@@ -1,0 +1,11 @@
+{
+  "name": "sonner",
+  "description": "Sonner toast notification component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/sonner.tsx",
+      "target": "src/components/ui/sonner.tsx"
+    }
+  ]
+}

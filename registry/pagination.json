@@ -1,0 +1,11 @@
+{
+  "name": "pagination",
+  "description": "Pagination component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/pagination.tsx",
+      "target": "src/components/ui/pagination.tsx"
+    }
+  ]
+}

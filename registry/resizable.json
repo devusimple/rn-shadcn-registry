@@ -1,0 +1,11 @@
+{
+  "name": "resizable",
+  "description": "Resizable panel component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/resizable.tsx",
+      "target": "src/components/ui/resizable.tsx"
+    }
+  ]
+}

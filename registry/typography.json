@@ -1,0 +1,11 @@
+{
+  "name": "typography",
+  "description": "Typography components for headings and text",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/typography.tsx",
+      "target": "src/components/ui/typography.tsx"
+    }
+  ]
+}

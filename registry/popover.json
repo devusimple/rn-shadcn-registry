@@ -1,0 +1,11 @@
+{
+  "name": "popover",
+  "description": "Popover component for floating content",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/popover.tsx",
+      "target": "src/components/ui/popover.tsx"
+    }
+  ]
+}

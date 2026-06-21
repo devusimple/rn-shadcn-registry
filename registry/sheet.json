@@ -1,0 +1,11 @@
+{
+  "name": "sheet",
+  "description": "Sheet component for slide-in panels",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/sheet.tsx",
+      "target": "src/components/ui/sheet.tsx"
+    }
+  ]
+}

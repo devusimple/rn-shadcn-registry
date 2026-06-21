@@ -1,0 +1,11 @@
+{
+  "name": "hover-card",
+  "description": "Hover card for previews",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/hover-card.tsx",
+      "target": "src/components/ui/hover-card.tsx"
+    }
+  ]
+}

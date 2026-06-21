@@ -1,0 +1,11 @@
+{
+  "name": "dropdown-menu",
+  "description": "Dropdown menu component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/dropdown-menu.tsx",
+      "target": "src/components/ui/dropdown-menu.tsx"
+    }
+  ]
+}

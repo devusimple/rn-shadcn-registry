@@ -1,0 +1,11 @@
+{
+  "name": "tooltip",
+  "description": "Tooltip component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/tooltip.tsx",
+      "target": "src/components/ui/tooltip.tsx"
+    }
+  ]
+}

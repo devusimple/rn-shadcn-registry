@@ -1,0 +1,13 @@
+{
+  "name": "alert",
+  "description": "Alert component for displaying notifications",
+  "dependencies": [
+    "tailwind-variants"
+  ],
+  "files": [
+    {
+      "source": "/components/alert.tsx",
+      "target": "src/components/ui/alert.tsx"
+    }
+  ]
+}

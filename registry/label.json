@@ -1,0 +1,11 @@
+{
+  "name": "label",
+  "description": "Label component for form fields",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/label.tsx",
+      "target": "src/components/ui/label.tsx"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "toggle",
+  "description": "Toggle button component",
+  "dependencies": [
+    "tailwind-variants"
+  ],
+  "files": [
+    {
+      "source": "/components/toggle.tsx",
+      "target": "src/components/ui/toggle.tsx"
+    }
+  ]
+}

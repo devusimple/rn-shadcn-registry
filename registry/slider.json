@@ -1,0 +1,11 @@
+{
+  "name": "slider",
+  "description": "Slider input component",
+  "dependencies": [],
+  "files": [
+    {
+      "source": "/components/slider.tsx",
+      "target": "src/components/ui/slider.tsx"
+    }
+  ]
+}

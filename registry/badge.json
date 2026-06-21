@@ -1,0 +1,13 @@
+{
+  "name": "badge",
+  "description": "Badge component for labels and statuses",
+  "dependencies": [
+    "tailwind-variants"
+  ],
+  "files": [
+    {
+      "source": "/components/badge.tsx",
+      "target": "src/components/ui/badge.tsx"
+    }
+  ]
+}
