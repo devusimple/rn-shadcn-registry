@@ -3,7 +3,7 @@
 
 @layer theme {
   :root {
-    @variant dark dark {
+    @variant dark {
       --color-background: oklch(0.145 0 0);
       --color-foreground: oklch(0.985 0 0);
       --color-card: oklch(0.205 0 0);
